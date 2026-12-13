@@ -26,7 +26,7 @@
                 
                 @if($equipo->Logo)
                     <div class="current-logo-preview" style="margin-bottom: 1rem; display: flex; align-items: center; gap: 1rem;">
-                        <img src="{{ asset('storage/' . $equipo->Logo) }}" style="width: 60px; height: 60px; object-fit: contain; border-radius: 8px; border: 2px solid #8b5cf6;">
+                        <img src="{{ str_starts_with($equipo->Logo, 'img/') ? asset($equipo->Logo) : asset('storage/' . $equipo->Logo) }}" style="width: 60px; height: 60px; object-fit: contain; border-radius: 8px; border: 2px solid #8b5cf6;">
                         <span style="color: #94a3b8; font-size: 0.9rem;">Escudo actual activo</span>
                     </div>
                 @endif

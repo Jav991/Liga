@@ -56,7 +56,7 @@
                         <td class="td-team">
                             <div style="display: flex; align-items: center; gap: 35px;">
                                 @if($equipo->Logo)
-                                    <img src="{{ asset('storage/' . $equipo->Logo) }}" class="img-escudo">
+                                    <img src="{{ str_starts_with($equipo->Logo, 'img/') ? asset($equipo->Logo) : asset('storage/' . $equipo->Logo) }}" class="img-escudo">
                                 @else
                                     <i class="fas fa-shield-alt no-logo-icon"></i>
                                 @endif
@@ -108,6 +108,9 @@
                                         <i class="fas fa-trash"></i>
                                     </button>
                                 </form>
+                                 <a href="{{ route('equipos.equiposSancionados', $equipo) }}" class="btn-action btn-sancionar" title="Sancionar">
+                                    <i class="fas fa-gavel"></i>
+                                </a>
                             </div>
                         </td>
                     </tr>

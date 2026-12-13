@@ -27,7 +27,7 @@
                 <div class="bg-white dark:bg-gray-800 overflow-hidden shadow-sm sm:rounded-xl border border-gray-200 dark:border-gray-700 p-6 flex flex-col justify-between hover:border-purple-500 dark:hover:border-purple-500 transition duration-300">
                     <div>
                         <div class="flex items-center justify-between mb-4">
-                            <span class="text-3xl">⚽</span>
+                            <span class="text-3xl">🏆</span>
                             <span class="text-xs font-semibold uppercase tracking-wider px-3 py-1 rounded-full bg-purple-100 dark:bg-purple-900/50 text-purple-600 dark:text-purple-300">
                                 Clasificación
                             </span>
@@ -53,7 +53,7 @@
                 <div class="bg-white dark:bg-gray-800 overflow-hidden shadow-sm sm:rounded-xl border border-gray-200 dark:border-gray-700 p-6 flex flex-col justify-between hover:border-emerald-500 dark:hover:border-emerald-500 transition duration-300">
                     <div>
                         <div class="flex items-center justify-between mb-4">
-                            <span class="text-3xl">🏆</span>
+                            <span class="text-3xl">⚽</span>
                             <span class="text-xs font-semibold uppercase tracking-wider px-3 py-1 rounded-full bg-emerald-100 dark:bg-emerald-900/50 text-emerald-600 dark:text-emerald-300">
                                 Jornadas
                             </span>
@@ -67,6 +67,28 @@
                     </div>
                     <a href="{{ route('partidos.create') }}" class="inline-block text-white font-semibold hover:text-emerald-400 transition">
                         Nuevo Enfrentamiento +
+                    </a>
+                </div>
+
+                <!-- Sancionar Equipos -->
+                <div class="bg-white dark:bg-gray-800 overflow-hidden shadow-sm sm:rounded-xl border border-gray-200 dark:border-gray-700 p-6 flex flex-col justify-between hover:border-emerald-500 dark:hover:border-emerald-500 transition duration-300">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="text-3xl">🟥</span>
+                            <span class="text-xs font-semibold uppercase tracking-wider px-3 py-1 rounded-full bg-emerald-100 dark:bg-emerald-900/50 text-emerald-600 dark:text-emerald-300">
+                                Sanciones
+                            </span>
+                        </div>
+                        <h4 class="text-xl font-bold text-gray-900 dark:text-white mb-2">
+                           Sancionar Equipos
+                        </h4>
+                        <p class="text-gray-600 dark:text-gray-400 text-sm mb-6">
+                            Sanciona a los equipos que hayan cometido alguna ilegalidad en algún
+                            encuentro
+                        </p>
+                    </div>
+                    <a href="{{ route('equipos.equiposSancionados') }}" class="inline-block text-white font-semibold hover:text-emerald-400 transition">
+                       Sancionar Equipos +
                     </a>
                 </div>
             </div>

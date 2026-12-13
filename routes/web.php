@@ -21,6 +21,7 @@ Route::middleware('auth')->group(function () {
     Route::resource('equipos', EquipoController::class,)->except('index', 'show');
     Route::resource('partidos', PartidoController::class,);
     Route::get('/equipos/filtro/{nombre}', [EquipoController::class, 'filtro'])->name('equipos.filtro');
+    Route::get('/equipos/sancionados', [EquipoController::class, 'sancionados'])->name('equipos.equiposSancionados');
 });
 
 require __DIR__.'/auth.php';

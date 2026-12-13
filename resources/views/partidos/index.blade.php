@@ -38,7 +38,7 @@
                         <td>
                             <div class="equipo-nombre">
                                 @if($partido->equipoLocal->Logo)
-                                    <img src="{{ asset('storage/' . $partido->equipoLocal->Logo) }}" class="table-match-logo">
+                                    <img src="{{ str_starts_with($partido->equipoLocal->Logo, 'img/') ? asset($partido->equipoLocal->Logo) : asset('storage/' . $partido->equipoLocal->Logo) }}" class="table-match-logo">
                                 @else
                                     <i class="fas fa-shield-alt"></i>
                                 @endif
@@ -55,7 +55,7 @@
                         <td>
                             <div class="equipo-nombre">
                                 @if($partido->equipoVisitante->Logo)
-                                    <img src="{{ asset('storage/' . $partido->equipoVisitante->Logo) }}" class="table-match-logo">
+                                    <img src="{{ str_starts_with($partido->equipoVisitante->Logo, 'img/') ? asset($partido->equipoVisitante->Logo) : asset('storage/' . $partido->equipoVisitante->Logo) }}" class="table-match-logo">
                                 @else
                                     <i class="fas fa-shield-alt"></i>
                                 @endif

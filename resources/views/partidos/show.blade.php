@@ -19,7 +19,7 @@
             <div class="bloque-equipo-unico">
                 <div class="contenedor-escudo-fijo">
                     @if($partido->equipoLocal && $partido->equipoLocal->Logo)
-                        <img src="{{ asset('storage/' . $partido->equipoLocal->Logo) }}" alt="Logo Local" class="img-ajustada">
+                        <img src="{{ str_starts_with($partido->equipoLocal->Logo, 'img/') ? asset($partido->equipoLocal->Logo) : asset('storage/' . $partido->equipoLocal->Logo) }}" alt="Logo Local" class="img-ajustada">
                     @else
                         <div class="placeholder-icon"><i class="fas fa-shield-alt"></i></div>
                     @endif
@@ -42,7 +42,7 @@
             <div class="bloque-equipo-unico">
                 <div class="contenedor-escudo-fijo">
                     @if($partido->equipoVisitante && $partido->equipoVisitante->Logo)
-                        <img src="{{ asset('storage/' . $partido->equipoVisitante->Logo) }}" alt="Logo Visitante" class="img-ajustada">
+                        <img src="{{ str_starts_with($partido->equipoVisitante->Logo, 'img/') ? asset($partido->equipoVisitante->Logo) : asset('storage/' . $partido->equipoVisitante->Logo) }}" alt="Logo Visitante" class="img-ajustada">
                     @else
                         <div class="placeholder-icon"><i class="fas fa-shield-alt"></i></div>
                     @endif

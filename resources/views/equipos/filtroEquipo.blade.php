@@ -9,7 +9,7 @@
         <div class="profile-header">
             <div class="team-logo-container">
                 @if($equipoBuscado->Logo)
-                    <img src="{{ asset('storage/' . $equipoBuscado->Logo) }}" alt="Escudo {{ $equipoBuscado->Nombre }}" class="img-header-escudo">
+                    <img src="{{ str_starts_with($equipoBuscado->Logo, 'img/') ? asset($equipoBuscado->Logo) : asset('storage/' . $equipoBuscado->Logo) }}" alt="Escudo {{ $equipoBuscado->Nombre }}" class="img-header-escudo">
                 @else
                     <div class="team-icon-default">
                         <i class="fas fa-shield-alt"></i>

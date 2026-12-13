@@ -113,4 +113,8 @@ class EquipoController extends Controller
             }
         }
     }
+
+    public function sancionados($puntosQuitados){
+        $equipoSancionado = Equipo::all();
+    }
 }
